@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_defrag_cell": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2defrag:defrag_cell",
+              "ae2defrag:extended_defrag_cell"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "ae2defrag:secondary_defrag_cell"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_defrag_cell",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ae2defrag:secondary_defrag_cell"
+    ]
+  }
+}

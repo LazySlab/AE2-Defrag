@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.ae2defrag.testmixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["ChunkSerializerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

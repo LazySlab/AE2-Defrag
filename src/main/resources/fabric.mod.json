@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "ae2defrag",
+  "version": "${version}",
+  "name": "AE2 Defrag",
+  "description": "Put a Defrag Cell into an ME Drive and it keeps the storage cells in order: every type on one cell, the big piles on the big cells.",
+  "authors": ["LazySlab"],
+  "license": "MIT",
+  "icon": "logo.png",
+  "entrypoints": {
+    "ae2": ["dev.ae2defrag.AE2Defrag"],
+    "ae2:client": ["dev.ae2defrag.Client"]
+  },
+  "mixins": ["ae2defrag.mixins.json"],
+  "depends": {
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabricloader": ">=0.14.21",
+    "fabric-api": ">=0.83.1",
+    "ae2": ">=15.0.12 <16"
+  }
+}

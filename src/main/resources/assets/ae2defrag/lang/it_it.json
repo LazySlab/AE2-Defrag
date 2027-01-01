@@ -1,0 +1,17 @@
+{
+  "item.ae2defrag.defrag_cell": "Cella di deframmentazione",
+  "item.ae2defrag.extended_defrag_cell": "Cella di deframmentazione estesa",
+  "item.ae2defrag.secondary_defrag_cell": "Cella di deframmentazione secondaria",
+  "item.ae2defrag.defrag_cell.use": "Inseriscila in un drive: ogni tipo resta in una sola cella, le quantità maggiori nelle celle più grandi",
+  "item.ae2defrag.secondary_defrag_cell.use": "Inseriscila in un altro drive: la cella di deframmentazione della rete si occupa anche di quello",
+  "gui.ae2defrag.tidy": "Tutto in ordine",
+  "gui.ae2defrag.moving": "Spostamento: %s, %s%%",
+  "gui.ae2defrag.moving_all": "Spostamento: %s",
+  "gui.ae2defrag.saving": "Accumulo di energia per uno scambio",
+  "gui.ae2defrag.sparing": "Pausa con i DISK, per non affaticare il disco rigido",
+  "gui.ae2defrag.no_power": "Energia insufficiente",
+  "gui.ae2defrag.no_space": "Celle insufficienti. Tipi che non entrano in una sola cella: %s",
+  "gui.ae2defrag.no_kinds": "Non ci sono più slot per nuovi tipi. Aggiungi una cella",
+  "gui.ae2defrag.one_is_enough": "Questo drive ne contiene già una",
+  "gui.ae2defrag.no_main": "Nessuna cella di deframmentazione in questa rete"
+}

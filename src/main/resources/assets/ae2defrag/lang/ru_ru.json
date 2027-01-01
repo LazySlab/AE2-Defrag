@@ -1,0 +1,17 @@
+{
+  "item.ae2defrag.defrag_cell": "Ячейка дефрагментации",
+  "item.ae2defrag.extended_defrag_cell": "Расширенная ячейка дефрагментации",
+  "item.ae2defrag.secondary_defrag_cell": "Вторичная ячейка дефрагментации",
+  "item.ae2defrag.defrag_cell.use": "Вставьте в накопитель: каждый вид лежит только в одной ячейке, а самые большие запасы — в самых больших",
+  "item.ae2defrag.secondary_defrag_cell.use": "Вставьте в другой накопитель: ячейка дефрагментации этой сети будет упорядочивать и его",
+  "gui.ae2defrag.tidy": "Всё разложено",
+  "gui.ae2defrag.moving": "Перемещение: %s, %s%%",
+  "gui.ae2defrag.moving_all": "Перемещение: %s",
+  "gui.ae2defrag.saving": "Накопление энергии для обмена местами",
+  "gui.ae2defrag.sparing": "Перерыв с DISK, чтобы поберечь жёсткий диск",
+  "gui.ae2defrag.no_power": "Недостаточно энергии",
+  "gui.ae2defrag.no_space": "Не хватает ячеек. Видов, не помещающихся в одну ячейку: %s",
+  "gui.ae2defrag.no_kinds": "Нет свободных слотов для новых видов. Добавьте ячейку",
+  "gui.ae2defrag.one_is_enough": "В этом накопителе уже есть одна",
+  "gui.ae2defrag.no_main": "В этой сети нет ячейки дефрагментации"
+}
