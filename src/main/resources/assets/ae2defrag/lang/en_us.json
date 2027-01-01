@@ -1,0 +1,17 @@
+{
+  "item.ae2defrag.defrag_cell": "Defrag Cell",
+  "item.ae2defrag.extended_defrag_cell": "Extended Defrag Cell",
+  "item.ae2defrag.secondary_defrag_cell": "Secondary Defrag Cell",
+  "item.ae2defrag.defrag_cell.use": "Put into a drive: keeps every type on one cell, the big piles on the big cells",
+  "item.ae2defrag.secondary_defrag_cell.use": "Put into another drive: the Defrag Cell of the network looks after that drive as well",
+  "gui.ae2defrag.tidy": "All in order",
+  "gui.ae2defrag.moving": "Moving %s: %s%%",
+  "gui.ae2defrag.moving_all": "Moving %s",
+  "gui.ae2defrag.saving": "Saving up power to swap places",
+  "gui.ae2defrag.sparing": "Taking a break from the DISKs, to go easy on the hard drive",
+  "gui.ae2defrag.no_power": "Not enough power",
+  "gui.ae2defrag.no_space": "Not enough cells. Types that do not fit on one: %s",
+  "gui.ae2defrag.no_kinds": "No free types left. Add a cell",
+  "gui.ae2defrag.one_is_enough": "This drive already has one",
+  "gui.ae2defrag.no_main": "No Defrag Cell on this network"
+}

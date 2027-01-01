@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[40,)"
+license="MIT"
+
+[[mods]]
+modId="ae2defrag"
+version="${version}"
+displayName="AE2 Defrag"
+authors="LazySlab"
+logoFile="logo.png"
+description='''Put a Defrag Cell into an ME Drive and it keeps the storage cells in order: every type on one cell, the big piles on the big cells.'''
+
+[[dependencies.ae2defrag]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.18.2,1.19)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ae2defrag]]
+modId="forge"
+mandatory=true
+versionRange="[40.1.60,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ae2defrag]]
+modId="ae2"
+mandatory=true
+versionRange="[11.1.4,12)"
+ordering="AFTER"
+side="BOTH"
