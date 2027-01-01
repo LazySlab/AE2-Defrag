@@ -1,0 +1,17 @@
+{
+  "item.ae2defrag.defrag_cell": "整理元件",
+  "item.ae2defrag.extended_defrag_cell": "扩展整理元件",
+  "item.ae2defrag.secondary_defrag_cell": "副整理元件",
+  "item.ae2defrag.defrag_cell.use": "插进驱动器：同一种东西只放一张盘，数量越多放越大的盘",
+  "item.ae2defrag.secondary_defrag_cell.use": "插进别的驱动器：网络里的整理元件把那台也一起收拾",
+  "gui.ae2defrag.tidy": "收拾好了",
+  "gui.ae2defrag.moving": "正在搬：%s %s%%",
+  "gui.ae2defrag.moving_all": "正在搬：%s",
+  "gui.ae2defrag.saving": "正在攒电，准备对调",
+  "gui.ae2defrag.sparing": "歇一会儿再动 DISK 盘，免得老写硬盘",
+  "gui.ae2defrag.no_power": "电不够",
+  "gui.ae2defrag.no_space": "盘不够，有 %s 种没地方单独放",
+  "gui.ae2defrag.no_kinds": "种类格满了，加张盘",
+  "gui.ae2defrag.one_is_enough": "这台已经有一张了",
+  "gui.ae2defrag.no_main": "网络里没有整理元件"
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "ae2defrag:block/drive/defrag_cell",
+  "textures": {
+    "particle": "ae2defrag:block/drive/extended_defrag_cell",
+    "cell": "ae2defrag:block/drive/extended_defrag_cell"
+  }
+}

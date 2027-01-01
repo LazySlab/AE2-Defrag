@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_io_port": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": "ae2:io_port" } ] }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": { "recipe": "ae2defrag:defrag_cell" }
+    }
+  },
+  "requirements": [ [ "has_io_port", "has_the_recipe" ] ],
+  "rewards": { "recipes": [ "ae2defrag:defrag_cell" ] }
+}

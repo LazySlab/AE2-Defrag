@@ -1,0 +1,77 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.143'
+}
+
+group = 'dev.ae2defrag'
+version = '1.3.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// AE2 and the add-ons we test against come as jars from a mods folder, see tools/gradle.sh. None of them goes into ours.
+def modsDir = file(providers.gradleProperty('modsDir').getOrElse('local-mods'))
+def jars = { String... prefixes ->
+    def all = modsDir.listFiles() ?: new File[0]
+    files(prefixes.collect { prefix ->
+        def found = all.findAll { it.name.startsWith(prefix) && it.name.endsWith('.jar') }
+        if (found.size() != 1) throw new GradleException("Need exactly one ${prefix}*.jar in ${modsDir}, found ${found*.name}")
+        found[0]
+    })
+}
+def testing = providers.gradleProperty('gameTests').isPresent()
+def minimal = providers.gradleProperty('minimal').isPresent() // AE2 alone, without the add-ons that bring disk holders of their own.
+def expanded = providers.gradleProperty('expanded').isPresent() // With Expanded AE on top of these.
+def things = providers.gradleProperty('things').getOrNull() // With a jar of AE2 Things as well, for its DISKs.
+def testDir = layout.buildDirectory.dir(minimal ? 'gametest-minimal' : things ? 'gametest-things' : 'gametest')
+if (testing) {
+    sourceSets.main.java.srcDir 'src/gametest/java'
+    sourceSets.main.resources.srcDir 'src/gametest/resources'
+}
+neoForge {
+    version = providers.gradleProperty('neoVersion').getOrElse('21.1.234') // It runs from 21.1.133 on, but the ExtendedAE in the tests wants a newer one.
+    parchment {
+        minecraftVersion = '1.21.1'
+        mappingsVersion = '2024.11.17'
+    }
+    runs {
+        client {
+            client()
+            gameDirectory = layout.buildDirectory.dir('client')
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = testDir
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'ae2defrag'
+            jvmArguments.addAll('-Xmx4g', '-XX:ActiveProcessorCount=5')
+        }
+    }
+    mods { ae2defrag { sourceSet sourceSets.main } }
+}
+repositories { mavenCentral() }
+configurations { runtimeClasspath.extendsFrom localRuntime }
+dependencies {
+    compileOnly jars('appliedenergistics2-', 'guideme-')
+    localRuntime jars('appliedenergistics2-', 'guideme-')
+    if (!minimal) localRuntime jars('ExtendedAE-', 'Glodium-', 'megacells-')
+    if (expanded) localRuntime jars('expandedae-', 'ae2wtlib-')
+    if (things) localRuntime files(things.split(','))
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.13.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.13.4'
+}
+tasks.named('test') {
+    useJUnitPlatform()
+    systemProperties providers.systemPropertiesPrefixedBy('plan.').get()
+    systemProperty 'java.util.concurrent.ForkJoinPool.common.parallelism', Math.min(16, Runtime.runtime.availableProcessors()) // The made-up networks are tried side by side.
+    testLogging { events 'passed', 'failed'; showStandardStreams = true; exceptionFormat = 'full' }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('processResources') {
+    inputs.property 'version', version
+    filesMatching('META-INF/neoforge.mods.toml') { expand version: version }
+}
+tasks.named('jar') {
+    enabled = !testing // So that no test ever ends up in a jar for players.
+    from('LICENSE') { rename { 'LICENSE_ae2defrag' } }
+}
+tasks.named('runGameTestServer') {
+    doFirst { if (!testing) throw new GradleException('Pass -PgameTests when running GameTests') }
+}

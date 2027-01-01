@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "extendedae"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "expandedae"
+      }
+    }
+  ],
+  "type": "ae2defrag:upgrade",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ae2defrag:defrag_cell"
+    },
+    {
+      "item": "extendedae:ex_io_port"
+    }
+  ],
+  "result": {
+    "id": "ae2defrag:extended_defrag_cell",
+    "count": 1
+  }
+}
