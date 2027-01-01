@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "ae2defrag",
+    "name": "AE2 Defrag",
+    "version": "${modVersion}",
+    "mcversion": "${minecraftVersion}",
+    "description": "Put a Defrag Cell into an ME Drive and it keeps the storage cells in order: every type on one cell, the big piles on the big cells.",
+    "authorList": ["LazySlab"],
+    "logoFile": "logo.png",
+    "dependencies": ["appliedenergistics2"]
+  }
+]

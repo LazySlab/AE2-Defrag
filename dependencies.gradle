@@ -1,0 +1,31 @@
+dependencies {
+    compileOnly("org.jetbrains:annotations:24.1.0")
+    api("com.github.GTNewHorizons:Applied-Energistics-2-Unofficial:${project.findProperty('ae2') ?: 'rv3-beta-1104-GTNH'}:dev") { exclude group: "curse.maven", module: "cofh-core-69162" }
+
+    testImplementation(platform('org.junit:junit-bom:5.10.2'))
+    testImplementation('org.junit.jupiter:junit-jupiter')
+    testRuntimeOnly('org.junit.platform:junit-platform-launcher')
+}
+
+test {
+    useJUnitPlatform()
+    testLogging { events('passed', 'failed'); exceptionFormat = 'full' }
+}
+
+// Forge discovers holders on the game classpath. Keep the release compilation separate.
+if (project.hasProperty('gameTests')) {
+    sourceSets.main.java.srcDir('src/gametest/java')
+    sourceSets.main.resources.srcDir('src/gametest/resources')
+    dependencies {
+        devOnlyNonPublishable('com.github.GTNewHorizons:Horizon-QA:0.15.0:dev')
+        runtimeOnlyNonPublishable('com.github.GTNewHorizons:AE2FluidCraft-Rework:1.6.3-gtnh:dev') { transitive = false }
+    }
+    // RFG launches the downgraded dev jar, never reobfuscate it into a release.
+    tasks.matching { it.name == 'reobfJar' }.configureEach { enabled = false }
+}
+
+// GTNHGradle treats an empty version property as its default (21,25).
+tasks.matching { it.name == 'downgradeJar' }.configureEach {
+    multiReleaseOriginal.set(false)
+    multiReleaseVersions.set([])
+}

@@ -1,0 +1,16 @@
+item.ae2defrag.defrag_cell.name=Комірка дефрагментації
+item.ae2defrag.extended_defrag_cell.name=Розширена комірка дефрагментації
+item.ae2defrag.secondary_defrag_cell.name=Вторинна комірка дефрагментації
+item.ae2defrag.defrag_cell.use=Вставте в привід: предмети кожного типу зберігаються в одній комірці, а найбільші запаси — у найбільших комірках
+item.ae2defrag.secondary_defrag_cell.use=Вставте в інший привід: комірка дефрагментації цієї мережі впорядковуватиме і його
+gui.ae2defrag.tidy=Усе впорядковано
+gui.ae2defrag.moving=Переміщення: %s, %s%%
+gui.ae2defrag.moving_all=Переміщення: %s
+gui.ae2defrag.saving=Накопичення енергії для обміну місцями
+gui.ae2defrag.no_power=Недостатньо енергії
+gui.ae2defrag.no_space=Бракує комірок. Типів, що не вміщуються в одну комірку: %s
+gui.ae2defrag.no_kinds=Немає вільних слотів для нових типів. Додайте комірку
+gui.ae2defrag.one_is_enough=У цьому приводі вже є одна
+gui.ae2defrag.no_main=У цій мережі немає комірки дефрагментації
+gui.ae2defrag.unsafe_amount=Забагато вмісту для безпечного впорядкування
+gui.ae2defrag.reshuffling=Очікування завершення ME Storage Reshuffle

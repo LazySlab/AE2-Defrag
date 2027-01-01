@@ -1,0 +1,16 @@
+item.ae2defrag.defrag_cell.name=Unidad de Desfragmentación
+item.ae2defrag.extended_defrag_cell.name=Unidad de Desfragmentación Extendida
+item.ae2defrag.secondary_defrag_cell.name=Unidad de Desfragmentación Secundaria
+item.ae2defrag.defrag_cell.use=Colócala en un rack de discos: cada tipo queda en una sola unidad, y las mayores cantidades en las unidades más grandes
+item.ae2defrag.secondary_defrag_cell.use=Colócala en otro rack de discos: la unidad de desfragmentación de la red también se ocupa de él
+gui.ae2defrag.tidy=Todo en orden
+gui.ae2defrag.moving=Moviendo %s: %s%%
+gui.ae2defrag.moving_all=Moviendo %s
+gui.ae2defrag.saving=Acumulando energía para hacer un intercambio
+gui.ae2defrag.no_power=Energía insuficiente
+gui.ae2defrag.no_space=Faltan unidades. Tipos que no caben en una sola unidad: %s
+gui.ae2defrag.no_kinds=No quedan espacios para nuevos tipos. Añade otra unidad
+gui.ae2defrag.one_is_enough=Este rack ya tiene una
+gui.ae2defrag.no_main=No hay ninguna unidad de desfragmentación en esta red
+gui.ae2defrag.unsafe_amount=Demasiado contenido para organizarlo de forma segura
+gui.ae2defrag.reshuffling=Esperando a que termine ME Storage Reshuffle

@@ -1,0 +1,16 @@
+item.ae2defrag.defrag_cell.name=Célula de Desfragmentação
+item.ae2defrag.extended_defrag_cell.name=Célula de Desfragmentação Estendida
+item.ae2defrag.secondary_defrag_cell.name=Célula de Desfragmentação Secundária
+item.ae2defrag.defrag_cell.use=Coloque em um gabinete: cada tipo fica em uma só célula, e as maiores quantidades nas maiores células
+item.ae2defrag.secondary_defrag_cell.use=Coloque em outro gabinete: a célula de desfragmentação da rede também cuida dele
+gui.ae2defrag.tidy=Tudo em ordem
+gui.ae2defrag.moving=Movendo %s: %s%%
+gui.ae2defrag.moving_all=Movendo %s
+gui.ae2defrag.saving=Acumulando energia para fazer uma troca
+gui.ae2defrag.no_power=Energia insuficiente
+gui.ae2defrag.no_space=Faltam células. Tipos que não cabem em uma única célula: %s
+gui.ae2defrag.no_kinds=Não há espaço para novos tipos. Adicione uma célula
+gui.ae2defrag.one_is_enough=Este gabinete já tem uma
+gui.ae2defrag.no_main=Nenhuma célula de desfragmentação nesta rede
+gui.ae2defrag.unsafe_amount=Quantidade excessiva para organizar com segurança
+gui.ae2defrag.reshuffling=Aguardando o ME Storage Reshuffle terminar

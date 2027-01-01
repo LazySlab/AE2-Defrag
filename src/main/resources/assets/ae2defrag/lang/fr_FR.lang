@@ -1,0 +1,16 @@
+item.ae2defrag.defrag_cell.name=Disque de défragmentation
+item.ae2defrag.extended_defrag_cell.name=Disque de défragmentation étendu
+item.ae2defrag.secondary_defrag_cell.name=Disque de défragmentation secondaire
+item.ae2defrag.defrag_cell.use=À placer dans un range-disque : chaque type reste sur un seul disque, les plus gros stocks sur les plus gros disques
+item.ae2defrag.secondary_defrag_cell.use=À placer dans un autre range-disque : le disque de défragmentation du réseau s'en occupe aussi
+gui.ae2defrag.tidy=Tout est rangé
+gui.ae2defrag.moving=Déplacement : %s, %s%%
+gui.ae2defrag.moving_all=Déplacement : %s
+gui.ae2defrag.saving=Accumule de l'énergie pour un échange
+gui.ae2defrag.no_power=Pas assez d'énergie
+gui.ae2defrag.no_space=Pas assez de disques. Types qui ne tiennent pas sur un seul disque : %s
+gui.ae2defrag.no_kinds=Plus aucun emplacement de type libre. Ajoutez un disque
+gui.ae2defrag.one_is_enough=Ce range-disque en contient déjà un
+gui.ae2defrag.no_main=Aucun disque de défragmentation sur ce réseau
+gui.ae2defrag.unsafe_amount=Quantité trop importante pour un rangement sûr
+gui.ae2defrag.reshuffling=Attend la fin de ME Storage Reshuffle

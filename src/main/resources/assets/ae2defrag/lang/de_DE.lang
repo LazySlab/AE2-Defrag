@@ -1,0 +1,16 @@
+item.ae2defrag.defrag_cell.name=Defragmentierungszelle
+item.ae2defrag.extended_defrag_cell.name=Erweiterte Defragmentierungszelle
+item.ae2defrag.secondary_defrag_cell.name=Sekundäre Defragmentierungszelle
+item.ae2defrag.defrag_cell.use=In ein Laufwerk einsetzen: Jeder Typ liegt nur auf einer Zelle, große Mengen auf großen Zellen
+item.ae2defrag.secondary_defrag_cell.use=In ein weiteres Laufwerk einsetzen: Die Defragmentierungszelle des Netzwerks räumt dann auch dieses auf
+gui.ae2defrag.tidy=Alles aufgeräumt
+gui.ae2defrag.moving=Verschiebt %s: %s%%
+gui.ae2defrag.moving_all=Verschiebt %s
+gui.ae2defrag.saving=Sammelt Energie zum Tauschen
+gui.ae2defrag.no_power=Nicht genug Energie
+gui.ae2defrag.no_space=Nicht genug Zellen. Typen, die nicht auf eine Zelle passen: %s
+gui.ae2defrag.no_kinds=Alle Typenplätze sind belegt. Füge eine Zelle hinzu
+gui.ae2defrag.one_is_enough=In diesem Laufwerk steckt schon eine
+gui.ae2defrag.no_main=Keine Defragmentierungszelle in diesem Netzwerk
+gui.ae2defrag.unsafe_amount=Zu große Menge für eine sichere Sortierung
+gui.ae2defrag.reshuffling=Wartet auf ME Storage Reshuffle

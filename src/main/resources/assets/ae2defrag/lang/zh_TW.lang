@@ -1,0 +1,16 @@
+item.ae2defrag.defrag_cell.name=整理元件
+item.ae2defrag.extended_defrag_cell.name=擴展整理元件
+item.ae2defrag.secondary_defrag_cell.name=副整理元件
+item.ae2defrag.defrag_cell.use=放進驅動器：同一種東西只放在一個元件上，數量越多的放越大的元件
+item.ae2defrag.secondary_defrag_cell.use=放進其他驅動器：網路中的整理元件會一併整理那台驅動器
+gui.ae2defrag.tidy=整理好了
+gui.ae2defrag.moving=正在搬移：%s %s%%
+gui.ae2defrag.moving_all=正在搬移：%s
+gui.ae2defrag.saving=正在儲存能量，準備對調
+gui.ae2defrag.no_power=能量不足
+gui.ae2defrag.no_space=元件不夠，有 %s 種沒辦法各自放在一個元件上
+gui.ae2defrag.no_kinds=類型欄位已滿，請再加一個元件
+gui.ae2defrag.one_is_enough=這台驅動器已經有一個了
+gui.ae2defrag.no_main=網路中沒有整理元件
+gui.ae2defrag.unsafe_amount=數量過大，已暫停整理
+gui.ae2defrag.reshuffling=等 ME Storage Reshuffle 忙完

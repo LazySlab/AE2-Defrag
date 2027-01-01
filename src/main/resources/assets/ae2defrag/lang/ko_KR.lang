@@ -1,0 +1,16 @@
+item.ae2defrag.defrag_cell.name=조각 모음 셀
+item.ae2defrag.extended_defrag_cell.name=확장 조각 모음 셀
+item.ae2defrag.secondary_defrag_cell.name=보조 조각 모음 셀
+item.ae2defrag.defrag_cell.use=드라이브에 넣으면 같은 종류를 한 셀에 모으고, 양이 많을수록 큰 셀에 둡니다
+item.ae2defrag.secondary_defrag_cell.use=다른 드라이브에 넣으면 네트워크의 조각 모음 셀이 그 드라이브도 함께 정리합니다
+gui.ae2defrag.tidy=정리 완료
+gui.ae2defrag.moving=옮기는 중: %s %s%%
+gui.ae2defrag.moving_all=옮기는 중: %s
+gui.ae2defrag.saving=자리를 맞바꿀 전력을 모으는 중
+gui.ae2defrag.no_power=전력이 부족합니다
+gui.ae2defrag.no_space=셀이 부족합니다. 한 셀에 모을 수 없는 유형: %s개
+gui.ae2defrag.no_kinds=유형 슬롯이 가득 찼습니다. 셀을 추가하세요
+gui.ae2defrag.one_is_enough=이 드라이브에는 이미 하나가 있습니다
+gui.ae2defrag.no_main=네트워크에 조각 모음 셀이 없습니다
+gui.ae2defrag.unsafe_amount=수량이 너무 많아 정리를 일시 중지했습니다
+gui.ae2defrag.reshuffling=ME Storage Reshuffle이 끝나기를 기다리는 중
