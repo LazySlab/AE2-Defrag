@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "expatternprovider"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:mod_loaded",
+        "modid": "expandedae"
+      }
+    }
+  ],
+  "type": "ae2defrag:upgrade",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "ae2defrag:defrag_cell"
+    },
+    {
+      "item": "expatternprovider:ex_io_port"
+    }
+  ],
+  "result": {
+    "item": "ae2defrag:extended_defrag_cell"
+  }
+}

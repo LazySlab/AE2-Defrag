@@ -1,0 +1,17 @@
+{
+  "item.ae2defrag.defrag_cell": "デフラグセル",
+  "item.ae2defrag.extended_defrag_cell": "拡張型デフラグセル",
+  "item.ae2defrag.secondary_defrag_cell": "副デフラグセル",
+  "item.ae2defrag.defrag_cell.use": "ドライブに入れると、同じ種類を1つのセルにまとめ、量の多いものほど大きなセルに移します",
+  "item.ae2defrag.secondary_defrag_cell.use": "別のドライブに入れると、ネットワークのデフラグセルがそのドライブも整理します",
+  "gui.ae2defrag.tidy": "整理完了",
+  "gui.ae2defrag.moving": "移動中：%s %s%%",
+  "gui.ae2defrag.moving_all": "移動中：%s",
+  "gui.ae2defrag.saving": "入れ替えに必要な電力を蓄積中",
+  "gui.ae2defrag.sparing": "ハードディスクをいたわるため、DISKはひと休み",
+  "gui.ae2defrag.no_power": "電力が足りません",
+  "gui.ae2defrag.no_space": "セルが足りません：1つのセルにまとめられない種類が%s種類あります",
+  "gui.ae2defrag.no_kinds": "タイプの空きがありません。セルを追加してください",
+  "gui.ae2defrag.one_is_enough": "このドライブにはすでに1つ入っています",
+  "gui.ae2defrag.no_main": "ネットワークにデフラグセルがありません"
+}
